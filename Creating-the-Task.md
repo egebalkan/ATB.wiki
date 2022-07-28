@@ -1,5 +1,3 @@
-# Creating the task
-
 Creating the task is the most input-intesive part of `ATB`. Your task needs to be in a .csv file with XYZ coordinates(in milimeters) and a flag designating that task as either a continuous task of coverage task.  Your .csv file needs to look something like this:  
 | 666.6667 | 1000 | 0        | c |
 |----------|------|----------|---|
