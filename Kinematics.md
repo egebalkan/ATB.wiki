@@ -1,0 +1,1 @@
+Robot kinematics are solved using the robotics-toolbox-python by Peter Corke. You can check out their [page](https://github.com/petercorke/robotics-toolbox-python) to see how that works!
